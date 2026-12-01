@@ -1,10 +1,60 @@
+<!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
-  <img src="banner.png" alt="singulyar-llm — Локальная модель СИНГУЛЯРА: Qwen2.5-0.5B в GGUF" width="100%">
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/singulyar-llm@main/repo-muse.svg" width="100%" alt="Муза singulyar-llm: мастерская ПРОФИЛЬ-СОЗВЕЗДИЕ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
+  <br/>
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/singulyar-llm@main/forge-divider.svg" width="62%" alt="делитель мастерской ПРОФИЛЬ-СОЗВЕЗДИЕ" />
 </div>
+<!--ФОРЖ:МУЗА:КОНЕЦ-->
+
+<!--ФОРЖ:ПАСПОРТ:НАЧАЛО-->
+<div align="center">
+  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы singulyar-llm №54 в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
+</div>
+
+| ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
+|---:|---:|---:|---|---:|
+| 55 | 11 | 112 | 2026-11-30 | 1 |
+<!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# singulyar-llm
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/singulyar-llm"><img src="banner.png" width="100%" alt="singulyar-llm — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
+
+# singulyar-llm
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/singulyar-llm"><img src="banner.png" width="100%" alt="singulyar-llm — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
+
+# singulyar-llm
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/singulyar-llm@main/banner.png" alt="singulyar-llm — Локальная модель СИНГУЛЯРА: Qwen2.5-0.5B в GGUF" width="100%">
+</div>
+
+
+
+
+
+
 
 # singulyar-llm — локальная модель СИНГУЛЯРА
 
-<p align="center"><img src=".github/social-preview.png" alt="singulyar-llm" width="100%"></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/rtynbirf/singulyar-llm@main/.github/social-preview.png" alt="singulyar-llm" width="100%"></p>
 
 
 Веса + инструкционный слой для голосового управления СИНГУЛЯРОМ RUVSON.
@@ -97,3 +147,10 @@ Adapter OS: UNAVAILABLE с причиной, пока модель не загр
 > (каждая < 100 МБ лимита git, но 468 МБ суммарно не должны тянуть клон).
 > Сборка: скачай 6 ассетов, склей по порядку, сверь SHA-256 по MANIFEST.txt.
 >
+
+<!--ФОРЖ:ПОДВАЛ-->
+---
+
+<div align="center">
+  <sub>◆ картина и штандарт — ручная ковка <a href="https://github.com/rtynbirf">КУЗНИ ПОЛИМАТ</a> · ЧЕЛОВЕК=АККАУНТ=PID1 ◆</sub>
+</div>

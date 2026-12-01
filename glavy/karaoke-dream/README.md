@@ -1,14 +1,58 @@
+<!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
-  <img src="banner.png" alt="karaoke-dream — Браузерное караоке мечты: неон, гид-вокал, оценка голоса" width="100%">
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/karaoke-dream@main/repo-muse.svg" width="100%" alt="Муза karaoke-dream: мастерская СЦЕНА СОФИТОВ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
+  <br/>
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/karaoke-dream@main/forge-divider.svg" width="62%" alt="делитель мастерской СЦЕНА СОФИТОВ" />
+</div>
+<!--ФОРЖ:МУЗА:КОНЕЦ-->
+
+<!--ФОРЖ:ПАСПОРТ:НАЧАЛО-->
+<div align="center">
+  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы karaoke-dream №31 в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
+</div>
+
+| ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
+|---:|---:|---:|---|---:|
+| 95 | 21 | 185 | 2026-11-30 | 1 |
+<!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# karaoke-dream
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/karaoke-dream"><img src="banner.png" width="100%" alt="karaoke-dream — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
+
+# karaoke-dream
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/karaoke-dream"><img src="banner.png" width="100%" alt="karaoke-dream — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
 </div>
 
 <div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/karaoke-dream@main/banner.png" alt="karaoke-dream — Браузерное караоке мечты: неон, гид-вокал, оценка голоса" width="100%">
+</div>
 
-<img src="public/logo.svg" alt="KARAOKE DREAM 2.0 — Неоновый вектор" width="100%">
+
+
+
+
+
+
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/rtynbirf/karaoke-dream@main/public/logo.svg" alt="KARAOKE DREAM 2.0 — Неоновый вектор" width="100%">
 
 # KARAOKE DREAM 2.0
 
-<p align="center"><img src=".github/social-preview.png" alt="karaoke-dream" width="100%"></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/rtynbirf/karaoke-dream@main/.github/social-preview.png" alt="karaoke-dream" width="100%"></p>
 
 
 **Браузерное караоке мечты: неон, гид-вокал, оценка голоса в реальном времени и «Зелёный коридор» — среда подстраивается под певца, а не певец под среду.**
@@ -44,6 +88,20 @@
 | Вечеринка | Очередь певцов, лидерборд, «большой экран» | готово |
 | Атмосфера | Неон-тема, тосты, reduced-motion, всё локально — голос не покидает браузер | готово |
 | След. фазы | ML-стемы (Demucs ONNX), MIDI-эталоны, сетевые комнаты, телефон-пульт | roadmap → `docs/04-roadmap.md` |
+
+## ИДЕАЛЬНОЕ КАРАОКЕ — однофайловый осколок
+
+[`ideal-karaoke.html`](ideal-karaoke.html) · live: <https://rtynbirf.github.io/karaoke-dream/ideal-karaoke.html>
+
+Один файл, ноль зависимостей, ноль сетевых запросов — «осколок знает целое»: канон 2.0 (единый источник правды, YIN, судья на медиане/MAD, «Зелёный коридор», гид-вокал, синтез минуса) плюс идеальное сверх 2.0:
+
+- **Октава-толерантный судья** — пой в своей октаве: разница считается с заворотом в ±600 центов, сцена не наказывает за уход на октаву ниже;
+- **Компенсация задержки микрофона** — авто-оценка из `outputLatency` + ручная подстройка ±300 мс: кривая голоса ложится на плашку нот;
+- **Песня «157 голосов»** — вторая встроенная композиция (эхо флагмана СИНГУЛЯР), минус и гид синтезируются в браузере;
+- **Зал и ноосфера-рекорды** — очередь певцов, топ-5 голосов на песню в localStorage;
+- **Эхо сцены** — свёрточный реверб голоса с живой громкостью; раздельные слои минуса / гида / голоса;
+- **Свой трек + Enhanced LRC** — честный гостевой режим: без эталонной мелодии судья оценивает ритм и стабильность, не притворяясь точностью.
+- **Каталог RUVSON целиком** — все 63 трека с текстами (`ruvson-catalog.js`, собран из репозитория [ruvson-lyrics](https://github.com/rtynbirf/ruvson-lyrics)): у треков 01–05 реальные минусы из архива (`minus/n01..n05.mp3`) + базовые тайминги строк; у остальных — текст без выдуманных меток + режим **«Синхро»** (разметка строк тапом, пробелом, хранится в localStorage и правится сколько угодно раз) + ссылка на оригинал на YouTube;
 
 ## Быстрый старт
 
@@ -97,6 +155,9 @@ AudioEngine (2 слоя, detune) ◄── «Зелёный коридор» (п
 
 ```
 index.html            # SPA-оболочка
+ideal-karaoke.html    # ИДЕАЛЬНОЕ КАРАОКЕ — однофайловый осколок (две встроенные песни без сети)
+ruvson-catalog.js     # каталог RUVSON целиком: 63 трека с текстами (генерируется из ruvson-lyrics)
+minus/                # реальные минусы RUVSON 01-05 (mp3) — поются с базовыми таймингами
 src/js/lyrics/        # LRC-парсер, синхронизация (чистая логика)
 src/js/scoring/       # судья + Зелёный коридор (чистая логика)
 src/js/songs/         # демо-композитор — единый источник правды
@@ -132,4 +193,11 @@ MIT — [`LICENSE`](LICENSE).
 
 *«Я пою там, где тренды молчат» — демо-песня прототипа.*
 
+</div>
+
+<!--ФОРЖ:ПОДВАЛ-->
+---
+
+<div align="center">
+  <sub>◆ картина и штандарт — ручная ковка <a href="https://github.com/rtynbirf">КУЗНИ ПОЛИМАТ</a> · ЧЕЛОВЕК=АККАУНТ=PID1 ◆</sub>
 </div>

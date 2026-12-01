@@ -43,22 +43,22 @@
 
 
 
-> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри главы). Оригиналы архивированы read-only, история коммитов сохранена там.
+> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf; снимки глав сведены с живыми HEAD оригиналов тактом «ФОНД 71 ЕДИНЫЙ» 2026-12-01. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри главы). Оригиналы архивированы read-only, история коммитов сохранена там.
 
 ## Оглавление
 
 | Глава | Источник | Файлов | Коммитов в ориг. | Снимок |
 |---|---|---|---|---|
-| [ruvson-lyrics](https://github.com/rtynbirf/ruvson/tree/main/glavy/ruvson-lyrics) | [оригинал](https://github.com/rtynbirf/ruvson-lyrics) | 407 | 58 | `37c34cf` |
-| [ruvson-rse2](https://github.com/rtynbirf/ruvson/tree/main/glavy/ruvson-rse2) | [оригинал](https://github.com/rtynbirf/ruvson-rse2) | 67 | 0 | `0f1b353` |
-| [karaoke-dream](https://github.com/rtynbirf/ruvson/tree/main/glavy/karaoke-dream) | [оригинал](https://github.com/rtynbirf/karaoke-dream) | 61 | 0 | `7a46e9c` |
-| [rumu](https://github.com/rtynbirf/ruvson/tree/main/glavy/rumu) | [оригинал](https://github.com/rtynbirf/rumu) | 12 | 27 | `ef463f1` |
-| [singulyar-llm](https://github.com/rtynbirf/ruvson/tree/main/glavy/singulyar-llm) | [оригинал](https://github.com/rtynbirf/singulyar-llm) | 32 | 59 | `2132443` |
-| [voice-atlas-llm](https://github.com/rtynbirf/ruvson/tree/main/glavy/voice-atlas-llm) | [оригинал](https://github.com/rtynbirf/voice-atlas-llm) | 202 | 97 | `5f4718d` |
+| [ruvson-lyrics](https://github.com/rtynbirf/ruvson/tree/main/glavy/ruvson-lyrics) | [оригинал](https://github.com/rtynbirf/ruvson-lyrics) | 666 | 223 | `c5dc92d` |
+| [ruvson-rse2](https://github.com/rtynbirf/ruvson/tree/main/glavy/ruvson-rse2) | [оригинал](https://github.com/rtynbirf/ruvson-rse2) | 90 | 112 | `11526a0` |
+| [karaoke-dream](https://github.com/rtynbirf/ruvson/tree/main/glavy/karaoke-dream) | [оригинал](https://github.com/rtynbirf/karaoke-dream) | 95 | 187 | `7780aa2` |
+| [rumu](https://github.com/rtynbirf/ruvson/tree/main/glavy/rumu) | [оригинал](https://github.com/rtynbirf/rumu) | 34 | 86 | `2f5fe13` |
+| [singulyar-llm](https://github.com/rtynbirf/ruvson/tree/main/glavy/singulyar-llm) | [оригинал](https://github.com/rtynbirf/singulyar-llm) | 55 | 116 | `8e14828` |
+| [voice-atlas-llm](https://github.com/rtynbirf/ruvson/tree/main/glavy/voice-atlas-llm) | [оригинал](https://github.com/rtynbirf/voice-atlas-llm) | 199 | 254 | `63bb819` |
 
 ## О чём эта книга
 
-Книга: песенная вселенная RUVSON/СИНГУЛЯР одним томом — тексты 65 треков, станок RSE-2, караоке-дрим, РУМУ, локальная модель, атлас голоса. Собрано из 6 репозиториев rtynbirf.
+Книга: песенная вселенная RUVSON/СИНГУЛЯР одним томом — тексты 71 трека (68 чистовиков + 3 честные ASR-транскрипции), станок RSE-2, караоке-дрим, РУМУ, локальная модель, атлас голоса. Собрано из 6 репозиториев rtynbirf.
 
 ## Как читать
 

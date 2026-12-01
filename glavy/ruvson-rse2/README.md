@@ -1,10 +1,60 @@
+<!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
-  <img src="banner.png" alt="ruvson-rse2 — Станок одной песни — движок сингулярности v2" width="100%">
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/ruvson-rse2@main/repo-muse.svg" width="100%" alt="Муза ruvson-rse2: мастерская НОТЫ-ЛЕНТЫ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
+  <br/>
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/ruvson-rse2@main/forge-divider.svg" width="62%" alt="делитель мастерской НОТЫ-ЛЕНТЫ" />
 </div>
+<!--ФОРЖ:МУЗА:КОНЕЦ-->
+
+<!--ФОРЖ:ПАСПОРТ:НАЧАЛО-->
+<div align="center">
+  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы ruvson-rse2 №53 в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
+</div>
+
+| ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
+|---:|---:|---:|---|---:|
+| 90 | 11 | 108 | 2026-11-30 | 6 |
+<!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# ruvson-rse2
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/ruvson-rse2"><img src="banner.png" width="100%" alt="ruvson-rse2 — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
+
+# ruvson-rse2
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/ruvson-rse2"><img src="banner.png" width="100%" alt="ruvson-rse2 — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
+
+# ruvson-rse2
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/ruvson-rse2@main/banner.png" alt="ruvson-rse2 — Станок одной песни — движок сингулярности v2" width="100%">
+</div>
+
+
+
+
+
+
 
 # RUVSON SINGULARITY ENGINE v2 (RSE-2)
 
-<p align="center"><img src=".github/social-preview.png" alt="ruvson-rse2" width="100%"></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/rtynbirf/ruvson-rse2@main/.github/social-preview.png" alt="ruvson-rse2" width="100%"></p>
 
 
 
@@ -30,3 +80,10 @@ OpenVoice+петля, kNN-VC, CREPE-судья).
 ## Лицензия
 
 MIT — см. [LICENSE](LICENSE).
+
+<!--ФОРЖ:ПОДВАЛ-->
+---
+
+<div align="center">
+  <sub>◆ картина и штандарт — ручная ковка <a href="https://github.com/rtynbirf">КУЗНИ ПОЛИМАТ</a> · ЧЕЛОВЕК=АККАУНТ=PID1 ◆</sub>
+</div>

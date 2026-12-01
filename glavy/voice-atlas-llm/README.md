@@ -1,13 +1,51 @@
+<!--ФОРЖ:МУЗА:НАЧАЛО-->
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/voice-atlas-llm@main/repo-muse.svg" width="100%" alt="Муза voice-atlas-llm: мастерская АРФА ГОЛОСОВ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
+  <br/>
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/voice-atlas-llm@main/forge-divider.svg" width="62%" alt="делитель мастерской АРФА ГОЛОСОВ" />
+</div>
+<!--ФОРЖ:МУЗА:КОНЕЦ-->
+
+<!--ФОРЖ:ПАСПОРТ:НАЧАЛО-->
+<div align="center">
+  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы voice-atlas-llm в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
+</div>
+
+| ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
+|---:|---:|---:|---|---:|
+| 199 | 28 | 253 | 2026-12-01 | 8 |
+<!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# voice-atlas-llm
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/voice-atlas-llm"><img src="banner.png" width="100%" alt="voice-atlas-llm — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
+
+# voice-atlas-llm
+
 <div align="center">
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/forge-banner-voice-atlas.svg" />
-  <img src="banner.png" alt="voice-atlas-llm — Модель-эксперт по клонированию голоса" width="100%">
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/voice-atlas-llm@main/banner.png" alt="voice-atlas-llm — Модель-эксперт по клонированию голоса" width="100%">
 </picture>
 </div>
 
+
+
+
+
+
+
 # Атлас-LLM · voice-atlas-llm
 
-<p align="center"><img src=".github/social-preview.png" alt="voice-atlas-llm" width="100%"></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/rtynbirf/rtynbirf@main/.github/social-preview.png" alt="voice-atlas-llm" width="100%"></p>
 
 
 
@@ -176,3 +214,10 @@ python evaluation/eval_qa.py --adapter models/atlas-qwen-0.5b --max-samples 40
 MIT (код и датасет). Базовые модели сохраняют свои лицензии
 (Qwen2.5 — Apache-2.0). Клонируйте голоса только с письменного согласия
 носителя — закон 7 и глава 17 атласа.
+
+<!--ФОРЖ:ПОДВАЛ-->
+---
+
+<div align="center">
+  <sub>◆ картина и штандарт — ручная ковка <a href="https://github.com/rtynbirf">КУЗНИ ПОЛИМАТ</a> · ЧЕЛОВЕК=АККАУНТ=PID1 ◆</sub>
+</div>
