@@ -1,0 +1,3 @@
+# CODEOWNERS тела «ruvson» — владельцы обязательны к ревью
+*       @rtynbirf
+/.github/  @rtynbirf
